@@ -1,45 +1,45 @@
-<h1 align="center">Hi 👋, I'm Ahmed Tohamy</h1>
-<h3 align="center">A Senior Mobile Developer</h3>
+# Ahmed Tohamy
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmed2hamy&label=Profile%20views&color=0e75b6&style=flat" alt="ahmed2hamy" /> </p>
+**Senior Mobile Engineer | Flutter · Android (Kotlin) · iOS**  
+Cairo, Egypt · Open to remote, freelance and relocation opportunities
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmed2hamy" alt="ahmed2hamy" /></a> </p>
+I have 6+ years of experience building, architecting and shipping production Android and iOS apps with Flutter, Dart and Kotlin. I've contributed to 30+ published apps across government, fintech, healthcare, education and e-commerce, with 10M+ combined app downloads, including UBA Mobile Banking.
 
-<p align="left"> <a href="https://twitter.com/ahmed2hamy9" target="blank"><img src="https://img.shields.io/twitter/follow/ahmed2hamy9?logo=twitter&style=for-the-badge" alt="ahmed2hamy9" /></a> </p>
+I led a team of 5 developers on EduWave and build with an AI-assisted workflow (Claude Code agents, skills and spec-driven development).
 
-- 🔭 I’m currently working on [EduWave K-12](https://play.google.com/store/apps/details?id=com.itgsolutions.eduwave&hl=en&gl=US)
+## What I work with
 
-- 🌱 I’m currently learning **Blockchain Development(DAPP)**
+| Area | Tools |
+|---|---|
+| Mobile | Flutter, Dart, Android (Kotlin), Java, iOS, Kotlin Multiplatform (KMP), Google Play Console, App Store Connect |
+| Architecture | Clean Architecture, MVVM, SOLID, object-oriented design, modularization, dependency injection |
+| State management | BLoC, Cubit, Provider, Riverpod |
+| Backend and APIs | REST APIs, Dio, GraphQL, Firebase, Supabase, push notifications, deep links |
+| Data | SQLite, Room, Hive, secure storage, offline synchronization, caching |
+| Quality and delivery | Unit, widget and integration testing, Git, GitHub Actions, Fastlane, CI/CD, Agile/Scrum |
+| AI-assisted engineering | Claude Code (CLAUDE.md project memory, custom agents, reusable skills), spec-driven development, AI-assisted code review, test generation |
+| Security and UX | OWASP mobile practices, encryption, secure authentication, Arabic/English (RTL) localization, accessibility |
 
-- 👨‍💻 All of my projects are available at [https://drive.google.com/file/d/1E92XuMIP_HUR7o4X_NE2OYQk8Zqb0Li-/view?usp=sharing](https://drive.google.com/file/d/1E92XuMIP_HUR7o4X_NE2OYQk8Zqb0Li-/view?usp=sharing)
+## Experience
 
-- 📝 I regularly write articles on [https://dev.to/ahmed2hamy](https://dev.to/ahmed2hamy)
+- **Techno-Ways**, Senior Mobile Developer (Apr 2025 – Present): government and enterprise apps for clients in Saudi Arabia, including eLog Driver, GTC Midani and Qiwam Hotels.
+- **Digital Wave Business Solutions**, Senior Mobile Developer (May 2024 – Apr 2025): e-commerce and retail apps such as The Beauty Secrets (100K+ downloads) and Natural Touch.
+- **BLDR Ventures**, Senior Mobile Developer (Feb 2023 – Apr 2024): Shams Health, Numa (digital banking, 10K+ downloads) and Sanaam.
+- **Integrated Technology Group (ITG)**, Junior → Mid-level Mobile Developer (Feb 2020 – Feb 2023): grew into senior-level responsibilities and led 5 developers on EduWave.
+- **CIT VERICASH**, Mobile Developer, part-time (Oct – Dec 2020): Flutter redevelopment of UBA Mobile Banking (10M+ downloads).
 
-- 💬 Ask me about **Flutter, Android, Kotlin, Java**
+## Selected apps
 
-- 📫 How to reach me **ahmed2hamy800@gmail.com**
+UBA Mobile Banking · The Beauty Secrets · Numa · eLog Driver · GTC Midani · Qiwam Hotels · EduWave · Sanaam
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1C0laTOaor9URE4a4lo5OCdiqrfV6zAVQ/view?usp=sharing](https://drive.google.com/file/d/1C0laTOaor9URE4a4lo5OCdiqrfV6zAVQ/view?usp=sharing)
+## Education and certifications
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+- B.Sc. Architectural Engineering, October High Institute, 2014 – 2019
+- Advanced Android Kotlin Development Nanodegree, Udacity with Google, 2022
+- One Million Arab Coders: Android Development Track, Udacity, 2019
+- Google Android Developer Challenge Scholarship, Udacity, 2015
+- English: C2 (Emmersion, 2023)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/ahmed2hamy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="ahmed2hamy" height="30" width="40" /></a>
-<a href="https://twitter.com/ahmed2hamy9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmed2hamy9" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ahmed2hamy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmed2hamy" height="30" width="40" /></a>
-</p>
+## Connect
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/ahmed2hamy"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ahmed2hamy" /></a><a href="https://ko-fi.com/ahmed2hamy"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="ahmed2hamy" /></a></p><br><br>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahmed2hamy&show_icons=true&locale=en&layout=compact" alt="ahmed2hamy" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ahmed2hamy&show_icons=true&locale=en" alt="ahmed2hamy" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmed2hamy&" alt="ahmed2hamy" /></p>
+[LinkedIn](https://www.linkedin.com/in/ahmed2hamy/)
