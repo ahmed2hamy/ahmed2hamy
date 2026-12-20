@@ -84,7 +84,9 @@ I'm a Senior Mobile Engineer with **6+ years** of experience building, architect
 
 ### ✍️ Writing
 
-I write about Flutter and Android on **[DEV](https://dev.to/ahmed2hamy)**, including an article on using Dio in Flutter.
+I write about Flutter and Android on **[DEV](https://dev.to/ahmed2hamy)**:
+
+- [Flutter Dio HTTP Client](https://dev.to/ahmed2hamy/flutter-dio-http-client-5d1d)
 
 ### ☕ Support
 
