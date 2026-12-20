@@ -41,6 +41,7 @@ I'm a Senior Mobile Engineer with **6+ years** of experience building, architect
 | Architecture | Clean Architecture, MVVM, SOLID, modularization, dependency injection |
 | State management | BLoC, Cubit, Provider, Riverpod |
 | Backend and APIs | REST APIs, Dio, GraphQL, Firebase, Supabase, push notifications, deep links |
+| Payments | Tabby, Tamara, Amazon Payment Services, Geidea, in-app purchases and subscriptions |
 | Data | SQLite, Room, Hive, secure storage, offline synchronization |
 | Quality and delivery | Unit, widget and integration testing, GitHub Actions, Fastlane, CI/CD, Agile/Scrum |
 | AI-assisted engineering | Claude Code (CLAUDE.md, custom agents, skills), spec-driven development, AI-assisted code review |
@@ -58,6 +59,8 @@ I'm a Senior Mobile Engineer with **6+ years** of experience building, architect
 | **Qiwam Hotels** | Hospitality, Hajj and Umrah | [Case study](https://ahmed2hamy.github.io/app-qiwam-hotels.html) |
 | **EduWave** | Education | [Case study](https://ahmed2hamy.github.io/eduwave.html) |
 | **Sanaam** | Fintech, earned-wage access | [Case study](https://ahmed2hamy.github.io/app-sanaam.html) |
+| **Rally** | Padel booking, Geidea payments | [Case study](https://ahmed2hamy.github.io/app-rally.html) |
+| **EzyEquip** | Equipment rental marketplace | [Case study](https://ahmed2hamy.github.io/app-ezyequip.html) |
 
 ### 💼 Experience
 
